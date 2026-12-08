@@ -3,3 +3,13 @@
 * {
   box-sizing: border-box;
 }
+
+:root {
+  --border-color: #cfcfc8;
+  --primary-color: #f6f6f2;
+  --ink: #1c1c1c;
+  --mute: #5a5a56;
+  --accent: #2f4fd8;
+  --fill: #ecece6;
+  --landing-page-padding: 200px;
+}
