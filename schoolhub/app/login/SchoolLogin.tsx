@@ -1,3 +1,5 @@
+import FormHeading from "./FormHeading";
+
 function SchoolCard({ name, location }: { name: string; location: string }) {
   return (
     <div className="border-[1.5px] rounded-lg border-(--border-color) flex items-center justify-between gap-3.5 p-4 bg-white">
@@ -24,19 +26,16 @@ function SchoolCard({ name, location }: { name: string; location: string }) {
 }
 
 export default function SchoolLogin() {
+  const formStepText =
+    "Pick the school you belong to. You will sign in on the next screen";
+
   return (
     <div className="bg-(--primary-color) flex flex-col justify-center gap-6 py-14 px-100 h-screen">
-      <div className="flex flex-col gap-2.5 items-start">
-        <p className="inline-block border border-(--mute) rounded-full py-0.5 px-2.5 text-[12px] bg-white">
-          Step 1 of 2
-        </p>
-        <h2 className="text-[32px] font-bold leading-[1.2]">
-          Choose your school
-        </h2>
+      <FormHeading formStepText="Step 1 of 2" formTitle="Choose your school">
         <p className="m-0 text-(--mute) leading-normal">
           Pick the school you belong to. You will sign in on the next screen
         </p>
-      </div>
+      </FormHeading>
 
       <div className="flex flex-col gap-1.5">
         <label htmlFor="school-input" className="font-semibold text-[14px]">
