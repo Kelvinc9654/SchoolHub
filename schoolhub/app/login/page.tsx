@@ -4,8 +4,8 @@ import UserLogin from "./UserLogin";
 export default function Login() {
   return (
     <div>
-      {/* <SchoolLogin /> */}
-      <UserLogin />
+      <SchoolLogin />
+      {/* <UserLogin /> */}
     </div>
   );
 }

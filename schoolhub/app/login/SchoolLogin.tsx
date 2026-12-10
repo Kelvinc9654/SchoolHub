@@ -26,11 +26,8 @@ function SchoolCard({ name, location }: { name: string; location: string }) {
 }
 
 export default function SchoolLogin() {
-  const formStepText =
-    "Pick the school you belong to. You will sign in on the next screen";
-
   return (
-    <div className="bg-(--primary-color) flex flex-col justify-center gap-6 py-14 px-100 h-screen">
+    <div className="flex flex-col min-h-screen justify-center gap-6 w-full max-w-xl mx-auto px-4 sm:px-6">
       <FormHeading formStepText="Step 1 of 2" formTitle="Choose your school">
         <p className="m-0 text-(--mute) leading-normal">
           Pick the school you belong to. You will sign in on the next screen

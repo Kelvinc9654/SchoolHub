@@ -20,7 +20,7 @@ function InputField({ inputType }: { inputType: string }) {
 
 export default function UserLogin() {
   return (
-    <div className="px-100 flex flex-col gap-6">
+    <div className="flex flex-col min-h-screen justify-center gap-6 w-full max-w-xl mx-auto px-4 sm:px-6">
       <FormHeading formStepText="Step 2 of 2" formTitle="Sign in">
         <p className="m-0 text-(--mute) leading-normal">
           Signed in to <b className="text-black">"selected school"</b>. Use the
