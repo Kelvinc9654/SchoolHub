@@ -13,3 +13,7 @@
   --fill: #ecece6;
   --landing-page-padding: 200px;
 }
+
+body {
+  background-color: #f6f6f2;
+}
