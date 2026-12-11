@@ -5,11 +5,11 @@ import Header from "./Header";
 
 export default function LandingPage() {
   return (
-    <div>
+    <main>
       <Header />
       <Banner />
       <Content />
       <Features />
-    </div>
+    </main>
   );
 }
