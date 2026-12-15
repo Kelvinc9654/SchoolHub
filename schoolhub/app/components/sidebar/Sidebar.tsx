@@ -12,7 +12,7 @@ export default function SideBar({ tabs }: { tabs: NavItems[] }) {
   const pathName = usePathname();
 
   return (
-    <aside className="py-5 px-4">
+    <aside className="py-5 px-4 flex-[0_0_232px]">
       <nav className="flex flex-col gap-4">
         {tabs.map((tab) => {
           const isActive = tab.href === pathName;
