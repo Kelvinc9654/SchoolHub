@@ -27,7 +27,7 @@ interface summaryProp {
 
 function Summary({ summaryData }: { summaryData: summaryProp[] }) {
   return (
-    <div className="flex gap-4">
+    <div className="flex flex-wrap gap-4">
       {summaryData.map((data, idx) => (
         <div
           key={idx}
@@ -70,7 +70,7 @@ function AssignmentsTab({
         {AssignmentsData.map((data) => (
           <div
             key={data.assignment}
-            className="grid grid-cols-4 gap-x-3 items-center border-t border-(--border-color) py-3"
+            className="grid grid-cols-3 lg:grid-cols-4 gap-x-3 items-center border-t border-(--border-color) py-3"
           >
             <div className="w-50 text-[15px] font-bold">{data.assignment}</div>
             <div className="w-50 text-(--mute) text-sm">{data.subject}</div>
@@ -87,7 +87,7 @@ function AssignmentsTab({
 
 function CurrentGradesTab({ GradeData }: { GradeData: GradeProp[] }) {
   return (
-    <Table flexGrowth="flex-[1_1_280px]">
+    <Table flexGrowth="flex-[1_1_280px] w-full">
       <TableHeader>
         <h3 className="m-0 font-bold text-xl">Current Grades</h3>
         <Link
@@ -154,7 +154,7 @@ export default function DashBoard() {
 
       <Summary summaryData={summaryMockData} />
 
-      <div className="flex items-start gap-5">
+      <div className="flex flex-col lg:flex-row items-start gap-5">
         <AssignmentsTab AssignmentsData={AssignmentsMockData} />
         <CurrentGradesTab GradeData={GradesMockData} />
       </div>

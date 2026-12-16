@@ -14,7 +14,7 @@ export default function StudentLayout({
   children: React.ReactNode;
 }) {
   return (
-    <section className="flex gap-5">
+    <section className="flex flex-col md:flex-row gap-5">
       <SideBar tabs={StudentTabs} />
 
       <main className="w-full">{children}</main>
