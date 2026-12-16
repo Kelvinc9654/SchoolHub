@@ -1,3 +1,4 @@
+import Heading from "../components/heading/Heading";
 import SideBar from "../components/sidebar/Sidebar";
 
 const StudentTabs = [
@@ -14,10 +15,14 @@ export default function StudentLayout({
   children: React.ReactNode;
 }) {
   return (
-    <section className="flex flex-col md:flex-row gap-5">
-      <SideBar tabs={StudentTabs} />
+    <section>
+      <Heading />
 
-      <main className="w-full">{children}</main>
+      <div className="flex flex-col md:flex-row gap-5">
+        <SideBar tabs={StudentTabs} />
+
+        <main className="w-full">{children}</main>
+      </div>
     </section>
   );
 }
