@@ -122,7 +122,7 @@ export default function ScheduleView() {
         <p className="text-(--mute)">Fall 2026 · Week of Nov 30</p>
       </div>
 
-      <div className="bg-white border-[1.5px] border-(--border-color) rounded-lg p-5 flex flex-col gap-3">
+      <div className="bg-white border-[1.5px] border-(--border-color) rounded-lg p-5 flex flex-col gap-3 overflow-x-auto">
         <h3 className="text-xl font-bold text-(--ink)">Weekly timetable</h3>
         <WeeklyTable />
       </div>
