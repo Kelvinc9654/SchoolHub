@@ -3,7 +3,7 @@ import Link from "next/link";
 function NameLogo() {
   return (
     <div className="flex items-center gap-2 text-(--ink) font-bold text-lg">
-      <img src="./logo.png" alt="Logo" className="w-10 h-10 " />
+      <img src="/logo.png" alt="Logo" className="w-10 h-10 " />
       <h3>School Hub</h3>
     </div>
   );
