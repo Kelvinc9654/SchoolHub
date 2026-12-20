@@ -49,7 +49,7 @@ function GradedTableBody({ selectedClass }: { selectedClass: ClassId }) {
 
   return (
     <div>
-      <div className="grid grid-cols-5 gap-y-2 gap-x-3 items-center py-3 text-[12px] leading-[0.06em] uppercase text-(--mute) font-semibold">
+      <div className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-y-5 gap-x-3 items-center py-3 text-[12px] leading-[0.06em] uppercase text-(--mute) font-semibold">
         {header.map((h) => (
           <div key={h}>{h}</div>
         ))}
@@ -58,13 +58,13 @@ function GradedTableBody({ selectedClass }: { selectedClass: ClassId }) {
       {assignmentData.map((data) => (
         <div
           key={data.id}
-          className="grid grid-cols-5 gap-y2 gap-x-3 items-center py-3 border-t border-(--border-color)"
+          className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-y-2 gap-x-3 items-center py-3 border-t border-(--border-color) text-[16px]"
         >
-          <h3>{data.title}</h3>
-          <p>{data.category}</p>
+          <h3 className="font-bold">{data.title}</h3>
+          <p className="text-sm text-(--mute)">{data.category}</p>
           <p>{data.scoreText}</p>
           <p>{data.percentageText}</p>
-          <p>{data?.feedback ?? "No Feedback"}</p>
+          <p className="text-sm">{data?.feedback ?? "No Feedback"}</p>
         </div>
       ))}
     </div>

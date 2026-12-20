@@ -35,7 +35,7 @@ function ClassBreakdown() {
     <Table>
       <h3 className="text-[20px] font-bold mx-0 mb-3">By class</h3>
 
-      <div className="grid grid-cols-[repeat(auto-fit,minmax(110px,1fr))] gap-y-2 gap-x-3 items-center py-3 text-[12px] text-(--mute) font-semibold leading-[.06em] uppercase">
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-y-5 gap-x-3 items-center py-3 text-[12px] text-(--mute) font-semibold leading-[.06em] uppercase">
         {tableHeaders.map((header) => (
           <div key={header}>{header}</div>
         ))}
@@ -44,7 +44,7 @@ function ClassBreakdown() {
       {BY_CLASS.map((cls) => (
         <div
           key={cls.classId}
-          className="grid grid-cols-5 gap-y-2 gap-x-3 items-center py-3 border-t text-[16]x"
+          className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-y-2 gap-x-3 items-center py-3 border-t text-[16px]"
         >
           <h3 className="font-bold">{cls.course}</h3>
           <p>{cls.hw}%</p>
